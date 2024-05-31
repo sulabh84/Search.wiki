@@ -40,4 +40,10 @@
 * keyword from job description
 * include experience and expertise learnt over the year relevant to the employer
 * keywords: Accomplished, Expert, Mastered, Proficient, Adept and keen learner
+### Design
+* Fonts: Cambria, Calibri, Arial, Times new roman, helvetica
+* Font size: general text 10/11, Heading/Subheadings 12/14
+* bold job description key words
+* user page margins to use more space for data
+* contact details : for India no need much info, for outside - dob, gender, nationality, full address, etc
 * 
