@@ -1,4 +1,4 @@
-Should focus on below
+### Should focus on below
 * Decision making
 * * Conducting a comparative analysis of proposals from ..
 * * Soliciting input from staff mem on a issue, important to company future
@@ -29,3 +29,4 @@ Should focus on below
 * * Coordinated social media marketing campaigns
 * * Built company website using interactive web design elements with HTML and CSS
 * * 
+### Goal - resume headline
