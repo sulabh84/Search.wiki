@@ -30,3 +30,6 @@
 * * Built company website using interactive web design elements with HTML and CSS
 * * 
 ### Goal - resume headline
+* review job desc and look for keywords that relates to your strengths and career experience
+* provide specific skills and when possible, exact numbers that quantify success
+* 
