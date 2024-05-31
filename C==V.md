@@ -52,4 +52,5 @@
 * start/end date, designation, name of the company, location
 * not 5-9 points in your experience
 * responsibilities and achievements are measurable
+* Use problem - action - result approach to list out your responsibilities
 * 
