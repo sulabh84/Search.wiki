@@ -46,5 +46,5 @@
 * bold job description key words
 * user page margins to use more space for data
 * contact details : for India no need much info, for outside - dob, gender, nationality, full address, etc
-* Name CV file appropriately - jon-doc-cv.doc
+* Name CV file appropriately - jon_doe_cv.doc
 * 
