@@ -1,0 +1,31 @@
+Should focus on below
+* Decision making
+* * Conducting a comparative analysis of proposals from ..
+* * Soliciting input from staff mem on a issue, important to company future
+* Leadership
+* * coach team members
+* * develop team strengths and improve weaknesses
+* * identify team goals and evaluate team progress
+* Problem-solving
+* * Collaborate with solution architects and developers to develop solution designs and to ensure solutions meet the business requirements
+* * establish high-quality user requirements and functional requirements.
+* Teamwork
+* * Supported the marketing of our social action project
+* * worked with 5 projects in sustainability project to reduce waste by 10%
+* Active Listening
+* Communication
+* * Able to communicate effectively with a wide range of people by showing interest and carefully listening of their needs
+* * Strong presentation & demonstration skills
+* * Confident, articulate & professional speaking abilities
+
+* Critical Thinking
+* Customer Service
+* * Deliver an excellent customer experience, helping customers choose the right product and service for their requirements
+* * Conducts contract reconciliations, cashing up & stocktaking
+* Managerial skills
+* * Oversaw all major hospitals IT projects for 10+ years
+* * Responsible for creating, improving, and developing IT project strategies
+* IT Skills
+* * Coordinated social media marketing campaigns
+* * Built company website using interactive web design elements with HTML and CSS
+* * 
