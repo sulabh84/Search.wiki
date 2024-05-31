@@ -49,8 +49,26 @@
 * Name CV file appropriately - jon_doe_cv.doc
 ### Work Experience
 * Just after profile section
-* start/end date, designation, name of the company, location
+* start/end-present date, designation, name of the company, location
 * not 5-9 points in your experience
 * responsibilities and achievements are measurable
 * Use problem - action - result approach to list out your responsibilities
-* 
+### craft responsibilities
+* use action verbs
+* * Instead of : talked, led, presented, organized 
+* * Use: addressed, corresponded, persuaded, publicized, reconciled 
+* * exp: organized meeting/orchestrated meeting, leading meeting/chaired meeting, 
+* * Instead of : organized, ordered, filed, 
+* * Use: catalogued, executed, monitored, operated
+* * Instead of : led, handled, oversaw
+* * Use: consolidated, appointed, delegated, established 
+* active voice
+* * exp : passive - Customer service process was devised and implemented
+* * exp : active - devised and implemented customer service process
+* bullet points
+### accomplishments or achievements
+* achievements never to be mixed up with your responsibilities, tasks and job duties
+* Using a particular skill, carrying out a particular activity, getting a measurable/quantifiable result/benefit
+* "What/so what" formula to craft the achievement
+* * what - problem resolved
+* * so what - outcome with quantifiable number
