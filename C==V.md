@@ -47,4 +47,9 @@
 * user page margins to use more space for data
 * contact details : for India no need much info, for outside - dob, gender, nationality, full address, etc
 * Name CV file appropriately - jon_doe_cv.doc
+### Work Experience
+* Just after profile section
+* start/end date, designation, name of the company, location
+* not 5-9 points in your experience
+* responsibilities and achievements are measurable
 * 
