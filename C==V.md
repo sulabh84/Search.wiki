@@ -72,3 +72,7 @@
 * "What/so what" formula to craft the achievement
 * * what - problem resolved
 * * so what - outcome with quantifiable number
+### skills
+* hard skills - necessary to deliver a job
+* soft skills - attributes and personality traits, 
+* * exp: Creativity/Persuasion- customer service and leadership/Collaboration/Adaptability/Emotional Intelligence
