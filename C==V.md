@@ -32,4 +32,12 @@
 ### Goal - resume headline
 * review job desc and look for keywords that relates to your strengths and career experience
 * provide specific skills and when possible, exact numbers that quantify success
+### Profile
+* highlight or give snapshot about you, what you have learned over the year, what you offer
+* hard and soft skills
+* job description relatable skills 
+* high ATS screening
+* keyword from job description
+* include experience and expertise learnt over the year relevant to the employer
+* keywords: Accomplished, Expert, Mastered, Proficient, Adept and keen learner
 * 
