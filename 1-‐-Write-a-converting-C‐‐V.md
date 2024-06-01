@@ -1,0 +1,7 @@
+* Short & concise flyer or sales page - 3 years/1 page, 3+ years/2 pages, 10+ years/2 pages
+* ATS friendly - application tracking system
+* Summarize your skills, achievements, experiences, relation
+* Mentions responsibilities
+* Results driven
+* Personality, Qualification and interests
+* CV styles - reverse chronological/Functional or skill based
