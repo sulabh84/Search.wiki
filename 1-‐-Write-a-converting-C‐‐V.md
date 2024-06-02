@@ -23,3 +23,8 @@
 * Understand req, rephrase, capabilities
 * keep it short, achievements, quantify results
 * have related learnings
+### ATS - Application Tracking System
+* ### Skills and Tools
+* First page - Tech or non Tech
+* Tech - Frameworks, Languages, Process, Version Controlling, Automation, Scripting, Infra, CICD, DBMS
+* Non Tech - Domain, Certifications, Tools, Process skills,
