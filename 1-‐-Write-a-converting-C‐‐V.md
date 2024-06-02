@@ -15,6 +15,7 @@
 * No "C.. V.." or "Rsu.."
 ### Profile section
 * job skill is the profile section
+* onsite experience
 * should match the job requirement
 * Profile, Objectives, highlight exp, skills 
 * On top - mini cover letter, connect 
