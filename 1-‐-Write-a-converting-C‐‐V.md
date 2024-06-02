@@ -13,3 +13,13 @@
 * Title with experience details
 * Certifications
 * No "C.. V.." or "Rsu.."
+### Profile section
+* job skill is the profile section
+* should match the job requirement
+* Profile, Objectives, highlight exp, skills 
+* On top - mini cover letter, connect 
+* Research job market
+* Find in-demand skills, tech, keywords
+* Understand req, rephrase, capabilities
+* keep it short, achievements, quantify results
+* have related learnings
