@@ -33,3 +33,5 @@
 * Focus on keywords, Action verbs, results, avoid irrelevant keywords
 * Sprinkle keywords, synonyms 
 * Achievements : Action + goals, Action + skill developed, Action + result
+### Other sections
+* Certifications/Publications, Education, Local language, Personal skills, Interests
