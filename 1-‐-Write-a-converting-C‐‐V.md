@@ -32,5 +32,5 @@
 ### Experiences and Responsibilities
 * Focus on keywords, Action verbs, results, avoid irrelevant keywords
 * Sprinkle keywords, synonyms 
-* Action + goals, Action + skill development, Action + result
+* Achievements : Action + goals, Action + skill developed, Action + result
 * 
