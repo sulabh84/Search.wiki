@@ -28,3 +28,8 @@
 * First page - Tech or non Tech
 * Tech - Frameworks, Languages, Process, Version Controlling, Automation, Scripting, Infra, CICD, DBMS
 * Non Tech - Domain, Certifications, Tools, Process skills,
+### Experiences and Responsibilities
+* Focus on keywords, Action verbs, results, avoid irrelevant keywords
+* Sprinkle keywords, synonyms 
+* Action + goals, Action + skill development, Action + result
+* 
