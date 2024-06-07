@@ -20,4 +20,8 @@
 * Avoid 'I', use 'You'
 * Direct & formal Salutation
 * Have story or example (relatable)
-* 
+* About company
+* Salary
+* Possible joining date & visa
+* closing & call to action
+* contact 
