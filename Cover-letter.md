@@ -14,3 +14,10 @@
 * What is employer focusing on
 * * human skills - innovation, collaboration, technical, cross functional, flexible, decision maker
 * * technical skills 
+### Content
+* Contact
+* Introduction
+* Avoid 'I', use 'You'
+* Direct & formal Salutation
+* Have story or example (relatable)
+* 
