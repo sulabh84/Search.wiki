@@ -10,4 +10,5 @@
 * core of job requirements
 * customize cv
 * customize cover letter
-* good company to apply - zalando, wayfair, finleap, delivery hero
+* good company to apply (mostly hire from outside germany but only apply when fully prepared) - zalando, wayfair, finleap, delivery hero
+* 
