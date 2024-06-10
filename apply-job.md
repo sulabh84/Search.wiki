@@ -11,4 +11,7 @@
 * customize cv
 * customize cover letter
 * good company to apply (mostly hire from outside germany but only apply when fully prepared) - zalando, wayfair, finleap, delivery hero
+* apply for most recent posted jobs
+* always apply from company website not from linkedin because company can refer new openings in their database once position available
+* do not use easy apply on linkedin until 300 jobs/month
 * 
