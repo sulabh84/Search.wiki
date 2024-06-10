@@ -25,7 +25,18 @@
 * * Degree MCA
 * * Degree BCA
 ### Tracking
-* Why?
+* Why? - company might come after 1 month and they do not mention about position and other things
 * How?
+* * s no
+* * company
+* * title
+* * expected salary
+* * date applied
+* * HR name
+* * HR email
+* * Phone
+* * Status
+* * Url - job description
+
 ### Followup
 * follow up in 1 week or 2-3 days of applcation
