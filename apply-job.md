@@ -10,3 +10,4 @@
 * core of job requirements
 * customize cv
 * customize cover letter
+* good company to apply - zalando, wayfair, finleap, delivery hero
