@@ -27,3 +27,5 @@
 ### Tracking
 * Why?
 * How?
+### Followup
+* follow up in 1 week or 2-3 days of applcation
