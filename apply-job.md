@@ -26,7 +26,7 @@
 * * Degree BCA
 ### Tracking
 * Why? - company might come after 1 month and they do not mention about position and other things
-* How?
+* How? - create excel sheet as per below fields and update for any application
 * * s no
 * * company
 * * title
