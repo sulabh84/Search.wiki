@@ -51,4 +51,8 @@
 * when searching over location select city not with country like munich, berlin etc.
 * don't use job language, it does not work because sometime language is german but inside they ask for english language
 * stepstone.at for austria
+### search keyword
+* visa sponsorship - for common profile like manager, it
+* relocation - this might not mean for visa sponsor
+* go to the company website - search for job title like tester, cloud and apply, they will sponsor visa
 * 
