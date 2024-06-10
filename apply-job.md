@@ -40,3 +40,6 @@
 
 ### Followup
 * follow up in 1 week or 2-3 days of applcation
+### linkedin premium
+* 1st month free, pay for 2nd month, then remove the subscription, that way they will give 30-40% discount
+* it is useful
