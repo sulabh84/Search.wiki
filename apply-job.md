@@ -16,4 +16,11 @@
 * do not use easy apply on linkedin until 300 jobs/month
 ### submission of application
 * submit the application in pdf format
-* name of file like cover_letter_name, name_cv
+* name of file like name_cover_letter, name_cv
+* files to attach with job (if asked for single file then create single file in below sequence and attach) - 
+* * cover letter
+* * cv
+* * experience certificate (relieving letter / Zeugnis) from all past employers
+* * certification - like java, db
+* * Degree MCA
+* * Degree BCA
