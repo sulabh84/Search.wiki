@@ -14,4 +14,6 @@
 * apply for most recent posted jobs
 * always apply from company website not from linkedin because company can refer new openings in their database once position available
 * do not use easy apply on linkedin until 300 jobs/month
-* 
+### submission of application
+* submit the application in pdf format
+* name of file like cover_letter_name, name_cv
