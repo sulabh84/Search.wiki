@@ -20,7 +20,7 @@
 * files to attach with job (if asked for single file then create single file in below sequence and attach) - 
 * * cover letter
 * * cv
-* * experience certificate (relieving letter / Zeugnis) from all past employers
+* * experience certificate (relieving letter / Zeugnis) from all past employers - all relieving letters, 
 * * certification - like java, db
 * * Degree MCA
 * * Degree BCA
