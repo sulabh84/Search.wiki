@@ -8,7 +8,7 @@
 * Too many bold 
 * quantifiable result
 * team size mentor
-* blank space in each line
+* blank space in each line - at the end of the line there should not be any blank space
 * quantifiable in job description 
 * remove keen lerner from heading
 
