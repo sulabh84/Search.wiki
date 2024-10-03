@@ -43,4 +43,18 @@
   - Conclude - this is a great opportunity for me, i know angular but i am learning react
 * Screening Questions
   - Under 1 min, you can ask do you see answer in detail or short
-
+  - Why are you interested in this Job? - researched about company, job, what are they trying to achieve? domain learning and technology
+  - You know what you are getting into
+  - Researched
+  - Prepared & Value gain
+  - Serious, enthusiastic & motivated - Mistake people do is, they talk more about themself than company
+  - Why are you interested in our company?
+  - Connection
+  - interest and motivation
+  - why this country? country is very diverse, people are coming from different backgrounds, i can learn from the skills of others, lifestyle, education, work life balance
+  - How does your day look like? look the job description and relate your day to day work, do not lie
+  - Similarities
+  - Experience Level
+  - Relatable daily routine
+  - How do you solve problem X ?
+  - 
