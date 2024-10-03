@@ -1,0 +1,44 @@
+### Screening Job Interview
+* Why?
+  - It will be 15-20-30 mins max
+  - why to choose you
+  - It save money and time of recruiter
+  - Can you communicate? focus is not english, but communication
+  - Are you motivated to apply for this job
+  - Enthusiasm & Interest
+  - Are you Competent? are you skilled? Skills, performance & capabilities
+* What
+  - Common connections. find common connection to job and company or domain or skills
+  - Accomplishments - what you achieved in different roles and experience, what result you have brought, have you saved money, quantify your results like saved some money, man days, increased sales
+  - Impact - what result it brought
+  - Trustworthy - why are switching so early
+* Ace Introduction
+  - Introduction is very very important, **Confident and Calm**, visual about awards and hobbies like swimming, hiking, gym, etc to be positive and calm
+  - Not a one way discussion, you need to know more about the company? what is structure of the team you are going to join?
+  - Greet with smile not smiling all the time, should not be too serious 
+  - Go with the flow, follow the interview, 
+* Prepare
+  - Job Description is the Blue print and very very important
+  - Research - research about the company and products and make common connection with your similar experience
+  - Company website
+  - Products
+  - News section & Press Release - is company acquired, is there any new product launch, 
+  - Connect with people and setup a chat
+  - Follow Company - follow what company is doing, what excite you
+  - Stories sell - have stories
+  - Practice - record your interview and see yourself
+* Types of Questions
+  - Open ended questions - no right and wrong questions, how to handle a particular situation? stories works here
+  - Closed questions - yes or no answer, or have you worked in that technology, keep job description in mind
+* Screening Questions
+  - Earliest start date - Have some date in mind, what is the notice period? How much time will it take to get Visa like 2-3 weeks?
+  - Visa status - do not lie? german embassy is issuing the visa, i just need offer letter and i can apply myself some my friends got the visa recently so the visa is not an issue
+  - Expected Salary - search the salary in payscale, glassdoor
+* Tell me about yourself
+  - Very very important section
+  - where are you coming from? where you want to go? then continue
+  - Under 2 mins
+  - Background - where i am coming from? where is my experience
+  - Destination - where i want to go? how you past experience will add value to the position you applied to
+  - Conclude - this is a great opportunity for me
+
