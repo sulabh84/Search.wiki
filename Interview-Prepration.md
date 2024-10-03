@@ -88,3 +88,22 @@
     + Passion for the role
     + Importance of the role
     + Mention in line with the employer's need
+  - Why there is a gap of 1 year
+    + Be authentic, dont be afraid
+    + what positive did you do?
+    + strategy to get back
+  - How much salary do you expect?
+    + Research budget - search the range online for the company and location
+    + Range or fix number
+    + Quote based on research
+    + talk your worth
+  - What are your strengths?
+    + Relevant - how you will add value to the company, think job description
+    + Specific & quantifiable - quantifiable result, how did you save time, money, efforts with automation
+    + soft or hard skill or both
+    + tell a story
+  - What are your weaknesses?
+    + Be irrelevant - something which does related to the job description, 
+    + Authentic & humble
+    + Strategy - think something which is not related to the job, no negative impact on company, business
+    + 
