@@ -43,5 +43,4 @@
   - Conclude - this is a great opportunity for me, i know angular but i am learning react
 * Screening Questions
   - Under 1 min, you can ask do you see answer in detail or short
-    - 
 
