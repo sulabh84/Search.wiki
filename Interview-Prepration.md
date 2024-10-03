@@ -57,4 +57,26 @@
   - Experience Level
   - Relatable daily routine
   - How do you solve problem X ?
+  - Approach
+  - Though process
+  - Synergy
+  - Follow job requirements
+  - why leaving your current job? never say bad about the current company, i do not see any room of improvement, i want international experience and that is why i want to move now
+  - Employer compares situation
+  - Relate to your long term goal
+  - Be positive
+  - What qualifies you for this position?
+  - Link - what problem company has and how to you can solve it with your past experience
+  - Confidence
+  - Credentials - results, certification
+  - What will be your greatest challenge? 
+  - Look for apprehensions & your view
+  - Strategy
+  - What is the greatest problem you solved? it should be big issue not like 2 lines of code.
+  - Problem solving limits
+  - Job expectations
+  - Answer with a  story
+  - Tie back to question
+  - What is your greatest accomplishment?
+  - your capabilities and results
   - 
