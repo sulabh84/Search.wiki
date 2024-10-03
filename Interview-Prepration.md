@@ -41,5 +41,7 @@
   - Background - where i am coming from? where is my experience, talk about accomplishments
   - Destination - where i want to go? how you past experience will add value to the position you applied to
   - Conclude - this is a great opportunity for me, i know angular but i am learning react
-
+* Screening Questions
+  - Under 1 min, you can ask do you see answer in detail or short
+  - 
 
