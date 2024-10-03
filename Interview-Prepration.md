@@ -38,7 +38,8 @@
   - Very very important section
   - where are you coming from? where you want to go? then continue
   - Under 2 mins
-  - Background - where i am coming from? where is my experience
+  - Background - where i am coming from? where is my experience, talk about accomplishments
   - Destination - where i want to go? how you past experience will add value to the position you applied to
-  - Conclude - this is a great opportunity for me
+  - Conclude - this is a great opportunity for me, i know angular but i am learning react
+
 
